@@ -1,0 +1,21 @@
+{
+  "source": "github",
+  "primary_repository": "https://github.com/veerarajeswarik/screenshot-exact-match.git",
+  "reference_repository": "https://github.com/veerarajeswarik/screenshot-exact-match-2.git",
+  "capabilities": [
+    { "capability": "application code", "source": "Primary repository; TanStack Start storefront scaffold and reusable shell", "outcome": "Migrate and complete in the existing Lovable project", "status": "in_progress", "next_action": "Build the customer pages and connect the existing demo flows." },
+    { "capability": "schema", "source": "No database schema or external data store detected", "outcome": "Not applicable; retain client-side demo state", "status": "not_applicable", "next_action": "None." },
+    { "capability": "records", "source": "Ten illustrative products and ten categories in the primary source", "outcome": "Migrate as local mock catalog data", "status": "in_progress", "next_action": "Preserve the bilingual catalog and verify product images." },
+    { "capability": "auth identities", "source": "No external authentication or user export; primary source has demo-only account state", "outcome": "Retain simulated customer sign-in without real accounts", "status": "in_progress", "next_action": "Connect demo account UI to local state." },
+    { "capability": "authorization", "source": "No roles or authorization rules detected", "outcome": "Not applicable to the customer-only demo", "status": "not_applicable", "next_action": "None." },
+    { "capability": "uploaded file bytes", "source": "Ten product and storefront images in the primary repository", "outcome": "Migrate the original local image files", "status": "in_progress", "next_action": "Copy images into the existing project and verify they render." },
+    { "capability": "external providers", "source": "None detected", "outcome": "No external providers will be added", "status": "not_applicable", "next_action": "None." },
+    { "capability": "public endpoints", "source": "None detected", "outcome": "No public endpoints will be added", "status": "not_applicable", "next_action": "None." },
+    { "capability": "callbacks", "source": "None detected", "outcome": "No callbacks will be added", "status": "not_applicable", "next_action": "None." },
+    { "capability": "webhooks", "source": "None detected", "outcome": "No webhooks will be added", "status": "not_applicable", "next_action": "None." },
+    { "capability": "schedules", "source": "None detected", "outcome": "No schedules will be added", "status": "not_applicable", "next_action": "None." },
+    { "capability": "secrets", "source": "No required secret variables detected", "outcome": "No secrets needed for the demo storefront", "status": "not_applicable", "next_action": "None." },
+    { "capability": "cutover", "source": "No production backend or provider to cut over", "outcome": "Not applicable", "status": "not_applicable", "next_action": "None." },
+    { "capability": "verification", "source": "Primary routes currently contain only the homepage placeholder", "outcome": "Verify storefront routes, demo shopping flows, responsive states, and project checks", "status": "pending", "next_action": "Run tests and browser checks after implementation." }
+  ]
+}

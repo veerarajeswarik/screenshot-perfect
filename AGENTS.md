@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Storefront architecture
+- Keep customer commerce and demo account flows client-side with the primary repository's mock catalog and local persistence; do not add a backend, admin interface, or live payment integration because this is a simulated customer storefront.
